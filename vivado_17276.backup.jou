@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Mar 28 00:58:34 2026
+# Process ID         : 17276
+# Current directory  : C:/Users/REVANTH/exp
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent17148 C:\Users\REVANTH\exp\exp.xpr
+# Log file           : C:/Users/REVANTH/exp/vivado.log
+# Journal file       : C:/Users/REVANTH/exp\vivado.jou
+# Running On         : DESKTOP-G8E7QRD
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 22631
+# Processor Detail   : AMD Ryzen 5 8640HS w/ Radeon 760M Graphics     
+# CPU Frequency      : 3493 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 66363 MB
+# Swap memory        : 9663 MB
+# Total Virtual      : 76026 MB
+# Available Virtual  : 61435 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/REVANTH/exp/exp.xpr
+update_compile_order -fileset sources_1
+generate_reports [get_report_config -of_object [get_runs impl_1] impl_1_route_report_incremental_reuse_0] 
+launch_simulation
+restart
+launch_simulation
+kill
+launch_simulation
